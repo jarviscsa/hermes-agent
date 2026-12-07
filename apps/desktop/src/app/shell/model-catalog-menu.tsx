@@ -1246,7 +1246,7 @@ function ModelFamilyRow({
         daybreak={daybreak}
         defaultEffort={defaultEffort}
         effort={effEffort}
-        effortLevels={caps?.reasoning_efforts}
+        effortLevels={((activeId && provider.capabilities?.[activeId]) || caps)?.reasoning_efforts}
         effortWire={isCurrent ? current.effortWire : undefined}
         fastControl={fastControl}
         isActive={isCurrent}
